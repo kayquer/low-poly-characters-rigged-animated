@@ -2,7 +2,7 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
-**[Descargar gratis en itch.io](https://kkyqr.itch.io/scitizia-people)** (donación opcional)
+**[Descarga gratuita](https://kkyqr.itch.io/scitizia-people)** (donación opcional)
 
 **Scitizia People** (Scitizia: pessoas) es una colección gratuita de **55 personajes low poly con esqueleto y animaciones**, con el aspecto retro de los juegos de 32 bits: 31 personajes con nombre (historia, copilotos y pilotos) y 24 variaciones de público. Se hicieron para el juego Kaltror Rally; nombres, caras y ropa son inventados, sin marcas ni personas reales.
 
