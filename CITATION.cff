@@ -3,7 +3,9 @@ message: "Se usar estes modelos, cite o repositório assim (opcional: os persona
 title: "Scitizia: pessoas - 55 personagens low poly com esqueleto e animações em glTF/GLB"
 type: dataset
 authors:
-  - alias: kayquer
+  - given-names: Kayque
+    family-names: Rotondo
+    alias: kayquer
 repository-code: "https://github.com/kayquer/scitizia-pessoas-64"
 url: "https://github.com/kayquer/scitizia-pessoas-64"
 license: CC0-1.0

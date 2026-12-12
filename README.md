@@ -6,9 +6,9 @@
 
 https://github.com/user-attachments/assets/58f36ce6-06f5-473f-8c92-55f8929fcd20
 
-▶️ **[Watch the video on YouTube](https://www.youtube.com/watch?v=Bqv8QLAiDzU)** · **[Download on itch.io](https://kkyqr.itch.io/scitizia-people)** (free, optional donation)
+▶️ **[Watch the video on YouTube](https://www.youtube.com/watch?v=Bqv8QLAiDzU)** · ⬇️ **[Download the zip from the pack page](https://kkyqr.itch.io/scitizia-people)** (free, optional donation)
 
-**Scitizia: people** is a free collection of 55 low poly characters with the retro look of 32-bit games, ready for real-time games: 31 named characters (story characters, co-drivers and drivers) and 24 crowd variations. Each character is a binary glTF 2.0 file (`.glb`) of 231 to 378 KB with **one continuous skinned mesh** of 1,058 to 1,806 triangles, the **same 19-bone humanoid skeleton** in all of them (A-pose at rest, up to 4 bones per vertex), a 256×512 px texture painted by code, with face, clothes and hair in pixels, baked light and shadow and "nearest" filtering, and **10 looping animations** on the skeleton: idle, walk, run, push, cheer, wave, jump, sit, crowd cheer, point. The characters were made for the game **Scitizia Rally Championship**; names, faces and clothes are made up, with no brand, logo or real person.
+**Scitizia: people** is a free collection of 55 low poly characters with the retro look of 32-bit games, ready for real-time games: 31 named characters (story characters, co-drivers and drivers) and 24 crowd variations. Each character is a binary glTF 2.0 file (`.glb`) of 231 to 378 KB with **one continuous skinned mesh** of 1,058 to 1,806 triangles, the **same 19-bone humanoid skeleton** in all of them (A-pose at rest, up to 4 bones per vertex), a 256×512 px texture painted by code, with face, clothes and hair in pixels, baked light and shadow and "nearest" filtering, and **10 looping animations** on the skeleton: idle, walk, run, push, cheer, wave, jump, sit, crowd cheer, point. The characters were made for the game **Kaltror Rally**; names, faces and clothes are made up, with no brand, logo or real person.
 
 ## Summary
 
