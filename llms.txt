@@ -1,0 +1,87 @@
+# Low Poly Characters: Rigged & Animated 3D People
+
+> 55 free rigged low poly 3D characters with animations in glTF/GLB, public domain (CC0 1.0), by Kayque Rotondo. One continuous skinned mesh per character (1058 to 1806 triangles), the same 19-bone humanoid skeleton in all, a 256x512 px nearest-filtered texture with baked lighting and 10 looping clips (idle, walk, run, push, celebrate, wave, jump, sit, crowd cheer, point). Meters, Y up, facing +Z.
+
+- Download page: https://kkyqr.itch.io/low-poly-characters-rigged-animated
+- Source: https://github.com/kayquer/low-poly-characters-rigged-animated
+- Catalog (JSON): catalog.json
+
+## Clips
+
+- `parado` (idle, 3.2 s): standing still breathing, shifts weight between legs and looks around
+- `andar` (walk, 1 s): walk cycle in place (1.37 m per cycle: 1.37 m/s)
+- `correr` (run, 0.667 s): run in place (2.2 m per cycle: 3.3 m/s)
+- `empurrar` (push, 1.333 s): pushing a car with both hands, taking short steps (0.75 m/s)
+- `comemorar` (celebrate, 0.8 s): jumping with arms up
+- `acenar` (wave, 1.6 s): waving with the right hand
+- `pular` (jump, 1.2 s): crouches, jumps and lands in place
+- `sentar` (sit, 3.2 s): seated (seat at ~0.45 m), gesturing and looking around
+- `torcer` (crowd cheer, 1.2 s): cheering with arms up, bouncing
+- `apontar` (point, 2.4 s): pointing forward with the right hand, the other on the hip
+
+## Story characters
+
+- [Zélia Brandão](models/mentor_zelia.glb): Mentor, head of Oficina Brandão: open orange jacket over a navy blue T-shirt, jeans, boots, short gray hair, glasses on her forehead, rag on her shoulder.
+- [Breno Cardim](models/rival_driver_breno.glb): Rival driver: red racing suit with white stripes, shoes, chestnut quiff.
+- [Lu Arantes](models/radio_host_lu.glb): Radio host: light blue button-up shirt, jeans, sneakers, dark curly hair, headband, headphones around her neck.
+- [Rafa Okumura](models/driver_academy_head_rafa.glb): Head of a young drivers program: red polo shirt with a beige collar, navy blue dress pants, sneakers, spiky dark hair, glasses.
+- [Tião Mourão](models/privateer_team_founder_tiao.glb): Founder of a collective of independent drivers: green short-sleeved button-up shirt, brown dress pants, boots, mustache, cap.
+- [Marta Quintela](models/team_director_marta.glb): Team director: purple blazer over a white shirt, purple dress pants, shoes, dark bun.
+- [Augusto Cardim](models/rival_team_owner_augusto.glb): Rival team owner: beige blazer with a burgundy tie, brown dress pants, shoes, white quiff, mustache.
+- [Dito](models/head_mechanic_dito.glb): Head mechanic: navy blue team overalls with blue stripes, boots, gloves, short gray hair, mustache.
+- [Rosa](models/team_boss_rosa.glb): Team boss: orange polo shirt with a navy blue collar, jeans, sneakers, dark ponytail.
+- [Seu Bento](models/farmer_bento.glb): Smallholder at the farm gate: beige button-up shirt, jeans, boots, straw hat.
+
+## Co-drivers
+
+- [Caetano Brito](models/co_driver_caetano.glb): Co-driver: orange team overalls with navy blue stripes, boots, short dark hair, headset.
+- [Inês Valadares](models/co_driver_ines.glb): Co-driver: navy blue team overalls with white stripes, boots, chestnut ponytail, headset.
+- [Cody Harlan](models/co_driver_cody.glb): Co-driver: red team overalls with white stripes, boots, short blond hair.
+- [Fiona Ashworth](models/co_driver_fiona.glb): Co-driver: green team overalls with beige stripes, boots, chestnut curly hair, headset.
+- [Lucía Moraleda](models/co_driver_lucia.glb): Co-driver: yellow team overalls with black stripes, boots, dark braid.
+
+## Rally drivers
+
+- [Rally driver, man 01](models/rally_driver_man_01.glb): Driver avatar (man, 22 years old): orange racing suit with navy blue stripes, shoes, spiky dark hair.
+- [Rally driver, woman 01](models/rally_driver_woman_01.glb): Driver avatar (woman, 25 years old): orange racing suit with navy blue stripes, shoes, dark curly hair.
+- [Rally driver, man 02](models/rally_driver_man_02.glb): Driver avatar (man, 30 years old): blue racing suit with white stripes, shoes, bald.
+- [Rally driver, woman 02](models/rally_driver_woman_02.glb): Driver avatar (woman, 34 years old): navy blue racing suit with white stripes, shoes, dark bob.
+- [Rally driver, man 03](models/rally_driver_man_03.glb): Driver avatar (man, 45 years old): green racing suit with yellow stripes, shoes, blond quiff, beard.
+- [Rally driver, woman 03](models/rally_driver_woman_03.glb): Driver avatar (woman, 48 years old): green racing suit with orange stripes, shoes, long red hair.
+- [Rally driver, man 04](models/rally_driver_man_04.glb): Driver avatar (man, 27 years old): white racing suit with orange stripes, shoes, short dark hair.
+- [Rally driver, woman 04](models/rally_driver_woman_04.glb): Driver avatar (woman, 29 years old): blue racing suit with white stripes, shoes, dark braid.
+- [Rally driver, man 05](models/rally_driver_man_05.glb): Driver avatar (man, 38 years old): yellow racing suit with navy blue stripes, shoes, dark curly hair, beard.
+- [Rally driver, woman 05](models/rally_driver_woman_05.glb): Driver avatar (woman, 22 years old): pink racing suit with black stripes, shoes, chestnut ponytail.
+- [Rally driver, man 06](models/rally_driver_man_06.glb): Driver avatar (man, 56 years old): black racing suit with red stripes, shoes, gray quiff, beard.
+- [Rally driver, woman 06](models/rally_driver_woman_06.glb): Driver avatar (woman, 41 years old): yellow racing suit with navy blue stripes, shoes, long dark hair.
+- [Rally driver, man 07](models/rally_driver_man_07.glb): Driver avatar (man, 33 years old): red racing suit with white stripes, shoes, short dark hair, beard.
+- [Rally driver, woman 07](models/rally_driver_woman_07.glb): Driver avatar (woman, 58 years old): light blue racing suit with white stripes, shoes, white bun, glasses.
+- [Rally driver, man 08](models/rally_driver_man_08.glb): Driver avatar (man, 24 years old): purple racing suit with white stripes, shoes, dark ponytail.
+- [Rally driver, woman 08](models/rally_driver_woman_08.glb): Driver avatar (woman, 31 years old): red racing suit with white stripes, shoes, red bob.
+
+## Crowd
+
+- [Spectator, man in a blue T-shirt](models/crowd_spectator_man_blue_tshirt.glb): Man in the crowd: blue T-shirt, jeans, sneakers, short dark hair.
+- [Spectator, woman in a green polo shirt](models/crowd_spectator_woman_green_polo.glb): Woman in the crowd: green polo shirt with a white collar, jeans, sneakers, dark ponytail.
+- [Spectator, older man in a straw hat](models/crowd_spectator_old_man_straw_hat.glb): Older man in the crowd: light blue button-up shirt, brown dress pants, boots, straw hat.
+- [Spectator, older woman in a navy blazer](models/crowd_spectator_old_woman_navy_blazer.glb): Older woman in the crowd: navy blue blazer over a white shirt, navy blue dress pants, shoes, gray bun, glasses.
+- [Spectator, man in a gray jacket](models/crowd_spectator_man_gray_jacket.glb): Man in the crowd: open gray jacket over a red T-shirt, jeans, boots, chestnut quiff, beard.
+- [Marshal, man in an orange reflective vest](models/crowd_marshal_man_orange_vest.glb): Man in the crowd: orange reflective vest over a blue shirt, navy blue dress pants, boots, bald, headset.
+- [Spectator, man in a red T-shirt and shorts](models/crowd_spectator_man_red_tshirt_shorts.glb): Man in the crowd: red T-shirt, navy blue shorts, sneakers, spiky chestnut hair, headphones around his neck.
+- [Mechanic, man in navy blue overalls](models/crowd_mechanic_man_navy_overalls.glb): Man in the crowd: navy blue team overalls with orange stripes, boots, gloves, short chestnut hair, mustache.
+- [Spectator, woman in a purple jacket](models/crowd_spectator_woman_purple_jacket.glb): Woman in the crowd: open purple jacket over a white T-shirt, jeans, boots, dark curly hair, headband.
+- [Spectator, man in a white polo shirt](models/crowd_spectator_man_white_polo.glb): Man in the crowd: white polo shirt with a navy blue collar, gray dress pants, shoes, short dark hair, glasses.
+- [Spectator, older man in a green T-shirt and cap](models/crowd_spectator_old_man_green_tshirt_cap.glb): Older man in the crowd: green T-shirt, brown shorts, shoes, mustache, cap.
+- [Spectator, older woman in a headscarf](models/crowd_spectator_old_woman_headscarf.glb): Older woman in the crowd: orange button-up shirt, jeans, sneakers, headscarf.
+- [Driver in the crowd, man in a blue racing suit](models/crowd_driver_man_blue_racing_suit.glb): Man in the crowd: blue racing suit with white stripes, shoes, short dark hair.
+- [Driver in the crowd, woman in a green racing suit](models/crowd_driver_woman_green_racing_suit.glb): Woman in the crowd: green racing suit with yellow stripes, shoes, chestnut braid.
+- [Spectator, man in a red shirt and cap](models/crowd_spectator_man_red_shirt_cap.glb): Man in the crowd: red button-up shirt, jeans, boots, beard, cap.
+- [Spectator, bald man in a green jacket](models/crowd_spectator_man_green_jacket_bald.glb): Man in the crowd: open green jacket over a beige T-shirt, gray dress pants, shoes, bald, glasses on his forehead.
+- [Spectator, man in a navy blue suit and tie](models/crowd_spectator_man_navy_suit_tie.glb): Man in the crowd: navy blue blazer with a red tie, navy blue dress pants, shoes, chestnut quiff.
+- [Marshal, man in a red reflective vest](models/crowd_marshal_man_red_vest.glb): Man in the crowd: red reflective vest over a white shirt, navy blue dress pants, boots, short dark hair, headset.
+- [Spectator, woman in a pink T-shirt](models/crowd_spectator_woman_pink_tshirt.glb): Woman in the crowd: pink T-shirt, blue shorts, sneakers, chestnut bun.
+- [Spectator, man in a green jacket and jeans](models/crowd_spectator_man_green_jacket_jeans.glb): Man in the crowd: open green jacket over a beige T-shirt, jeans, sneakers, dark quiff.
+- [Spectator, older man in a blue polo shirt](models/crowd_spectator_old_man_blue_polo.glb): Older man in the crowd: blue polo shirt, brown dress pants, shoes, bald, glasses.
+- [Mechanic, woman in orange overalls](models/crowd_mechanic_woman_orange_overalls.glb): Woman in the crowd: orange team overalls with navy blue stripes, boots, gloves, dark ponytail.
+- [Worker, man in a light blue shirt with a rag on his shoulder](models/crowd_worker_man_light_blue_shirt.glb): Man in the crowd: light blue button-up shirt, brown shorts, boots, short chestnut hair, rag on his shoulder.
+- [Spectator, bearded man in a white T-shirt](models/crowd_spectator_man_white_tshirt_beard.glb): Man in the crowd: white T-shirt, jeans, sneakers, dark curly hair, beard.
