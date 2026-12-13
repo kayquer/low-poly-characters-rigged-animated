@@ -4,9 +4,9 @@
 
 ![Mosaic with the 55 low poly characters: mentor in an orange jacket, driver in a red racing suit, radio host with headphones around her neck, team bosses, farmer in a straw hat, co-drivers, drivers and spectators, standing, waving, pointing and celebrating](docs/low-poly-characters-mosaic.jpg)
 
-https://github.com/user-attachments/assets/58f36ce6-06f5-473f-8c92-55f8929fcd20
+https://github.com/user-attachments/assets/454a0fd4-6030-475d-be28-dcad4c6c4e82
 
-▶️ **[Watch the video on YouTube](https://www.youtube.com/watch?v=Bqv8QLAiDzU)** · ⬇️ **[Download the zip from the pack page](https://kkyqr.itch.io/low-poly-characters-rigged-animated)** (free, optional donation)
+▶️ **[Watch the video on YouTube](https://www.youtube.com/watch?v=eIVCH-eMBsg)** · ⬇️ **[Download the zip from the pack page](https://kkyqr.itch.io/low-poly-characters-rigged-animated)** (free, optional donation)
 
 **Low Poly Characters: Rigged & Animated 3D People** is a free collection of 55 rigged low poly 3D characters with animations and the retro look of 32-bit games, ready for real-time games: 31 named characters (story characters, rally co-drivers and drivers) and 24 crowd variations. Each character is a binary glTF 2.0 file (`.glb`) of 231 to 378 KB with **one continuous skinned mesh** of 1,058 to 1,806 triangles, the **same 19-bone humanoid skeleton** in all of them (A-pose at rest, up to 4 bones per vertex), a 256×512 px texture painted by code, with face, clothes and hair in pixels, baked light and shadow and "nearest" filtering, and **10 looping animations** on the skeleton: idle, walk, run, push, celebrate, wave, jump, sit, crowd cheer, point. They were made for a rally game; names, faces and clothes are made up, with no brand, logo or real person.
 

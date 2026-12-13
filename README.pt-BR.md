@@ -4,7 +4,7 @@
 
 ![Mosaico com os 55 personagens low poly: mentora de jaqueta laranja, piloto de macacão vermelho, locutora de fone no pescoço, chefes de equipe, sitiante de chapéu de palha, copilotos, pilotos e pessoas do público, parados, acenando, apontando e comemorando](docs/low-poly-characters-mosaic.jpg)
 
-▶️ **[Veja o vídeo no YouTube](https://www.youtube.com/watch?v=Bqv8QLAiDzU)** · ⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/low-poly-characters-rigged-animated)** (grátis, doação opcional)
+▶️ **[Veja o vídeo no YouTube](https://www.youtube.com/watch?v=eIVCH-eMBsg)** · ⬇️ **[Baixe o zip na página do pacote](https://kkyqr.itch.io/low-poly-characters-rigged-animated)** (grátis, doação opcional)
 
 **Low Poly Characters: Rigged & Animated 3D People** é uma coleção gratuita de 55 personagens 3D low poly com esqueleto (rigged) e animações, com o visual retrô dos jogos de 32 bits, prontos para jogos em tempo real: 31 personagens com nome (história, copilotos e pilotos de rali) e 24 variações de multidão. Cada personagem é um arquivo glTF 2.0 binário (`.glb`) de 231 a 378 KB com **uma malha contínua com pele** de 1.058 a 1.806 triângulos, o **mesmo esqueleto humanoide de 19 ossos** em todos (pose A no repouso, até 4 ossos por vértice), uma textura de 256×512 px pintada por código, com rosto, roupa e cabelo em pixels, luz e sombra assadas e filtro "nearest", e **10 animações em loop** no esqueleto: parado, andar, correr, empurrar, comemorar, acenar, pular, sentar, torcer, apontar. Foram feitos para um jogo de rali; nomes, rostos e roupas são inventados, sem marca, logotipo ou pessoa real.
 
